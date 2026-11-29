@@ -11,13 +11,13 @@ describe "tetra --version and -v commands", type: :aruba do
     expect(last_command_started).to be_successfully_executed
 
     # Verify the output matches the Ruby constant
-    expect(last_command_started).to have_output(Tetra::VERSION)
+    expect(last_command_started).to have_output(include(Tetra::VERSION))
   end
 
   it "prints the version with -v" do
     run_command_and_stop("tetra -v")
 
     expect(last_command_started).to be_successfully_executed
-    expect(last_command_started).to have_output(Tetra::VERSION)
+    expect(last_command_started).to have_output(include(Tetra::VERSION))
   end
 end

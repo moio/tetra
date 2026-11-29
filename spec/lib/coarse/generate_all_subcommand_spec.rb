@@ -3,7 +3,7 @@
 require "spec_helper"
 
 describe "`tetra generate-all`", type: :aruba do
-  # rubocop:disable RSpec/ExampleLength
+  # rubocop:disable-next RSpec/ExampleLength
   it "generates specs and tarballs for a sample package, source archive workflow" do
     # Use binread for binary files
     archive_source = File.join("spec", "data", "#{Tetra::CCOLLECTIONS}.zip")
@@ -70,9 +70,8 @@ describe "`tetra generate-all`", type: :aruba do
     spec_path = "../../packages/commons-collections/commons-collections.spec"
     expect(spec_path).to have_file_content(/0001-Sources-updated.patch/)
   end
-  # rubocop:enable RSpec/ExampleLength
 
-  # rubocop:disable RSpec/ExampleLength
+  # rubocop:disable-next RSpec/ExampleLength
   it "generates specs and tarballs for a sample package, manual source workflow" do
     # Use binread
     archive_source = File.join("spec", "data", "#{Tetra::CCOLLECTIONS}.zip")
@@ -153,5 +152,4 @@ describe "`tetra generate-all`", type: :aruba do
     expect(spec_path).to have_file_content(/0001-Sources-updated.patch/)
     expect(spec_path).to have_file_content(/commons-collections.zip/)
   end
-  # rubocop:enable RSpec/ExampleLength
 end
