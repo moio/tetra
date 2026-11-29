@@ -41,7 +41,7 @@ describe Tetra::Pom do
     end
   end
 
-  # rubocop:disable Layout/LineLength
+  # rubocop:disable-next Layout/LineLength
   describe "#description" do
     it "reads the description" do
       expect(commons_pom.description).to eq "Apache Commons Logging is a thin adapter allowing configurable bridging to other,\n    well-known logging systems."
@@ -56,7 +56,6 @@ describe Tetra::Pom do
       expect(struts_apps_pom.description).to eq "Apache Struts 2"
     end
   end
-  # rubocop:enable Layout/LineLength
 
   describe "#url" do
     it "reads the url" do
